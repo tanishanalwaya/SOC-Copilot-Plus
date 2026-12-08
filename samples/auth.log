@@ -1,0 +1,10 @@
+Dec  8 10:00:00 web01 sshd[2101]: Failed password for root from 203.0.113.45 port 50000 ssh2
+Dec  8 10:00:07 web01 sshd[2101]: Failed password for root from 203.0.113.45 port 50001 ssh2
+Dec  8 10:00:14 web01 sshd[2101]: Failed password for root from 203.0.113.45 port 50002 ssh2
+Dec  8 10:00:21 web01 sshd[2101]: Failed password for root from 203.0.113.45 port 50003 ssh2
+Dec  8 10:00:28 web01 sshd[2101]: Failed password for root from 203.0.113.45 port 50004 ssh2
+Dec  8 10:00:35 web01 sshd[2101]: Failed password for root from 203.0.113.45 port 50005 ssh2
+Dec  8 10:01:10 web01 sshd[2102]: Accepted password for root from 203.0.113.45 port 50010 ssh2
+Dec  8 10:02:00 web01 useradd[2110]: new user: name=backupsvc, UID=1002, GID=1002, home=/home/backupsvc, shell=/bin/bash
+Dec  8 10:03:15 web01 sudo:  backupsvc : TTY=pts/0 ; PWD=/home/backupsvc ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Dec  8 10:30:00 web01 sshd[2200]: Accepted publickey for admin from 192.0.2.10 port 40000 ssh2
